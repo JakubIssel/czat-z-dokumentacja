@@ -1,0 +1,79 @@
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --text: #1d2430;
+  --muted: #5d6675;
+  --accent: #2459d6;
+  --accent-soft: #e8eefc;
+  --border: #dde1e8;
+  --error: #b42318;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+  background: var(--bg);
+}
+
+body { margin: 0; }
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+h1 { font-size: 1.6rem; margin: 0 0 4px; }
+.lead { margin: 0; color: var(--muted); }
+
+#chat { display: flex; flex-direction: column; gap: 12px; flex: 1; }
+
+.msg { padding: 12px 16px; border-radius: 12px; line-height: 1.5; max-width: 90%; }
+.msg-user { align-self: flex-end; background: var(--accent); color: #fff; }
+.msg-bot { align-self: flex-start; background: var(--card); border: 1px solid var(--border); }
+.msg-error { align-self: flex-start; background: #fdecea; color: var(--error); }
+.waiting { color: var(--muted); font-style: italic; }
+
+.answer { margin: 0; white-space: pre-wrap; }
+.sources-label { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin: 12px 0 4px; }
+.sources { margin: 0; padding-left: 22px; font-size: 0.9rem; }
+.sources li { margin-bottom: 6px; }
+.source-title { display: block; font-weight: 600; }
+.source-quote { color: var(--muted); }
+.meta { margin: 10px 0 0; font-size: 0.8rem; color: var(--muted); }
+
+.examples { display: flex; flex-wrap: wrap; gap: 8px; }
+.examples button {
+  border: 1px solid var(--border);
+  background: var(--card);
+  border-radius: 999px;
+  padding: 6px 12px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.9rem;
+}
+.examples button:hover { background: var(--accent-soft); }
+
+form { display: flex; gap: 8px; position: sticky; bottom: 16px; }
+input {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  font: inherit;
+}
+input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+form button {
+  padding: 0 20px;
+  border: 0;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #fff;
+  font: inherit;
+  cursor: pointer;
+}
+form button:disabled { opacity: 0.5; cursor: wait; }
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

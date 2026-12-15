@@ -1,0 +1,22 @@
+[
+  {"q": "Ile dni ma klient na zwrot towaru bez podania przyczyny?", "file": "zwroty_i_reklamacje.md", "keywords": ["30"]},
+  {"q": "Kto płaci za odesłanie zwracanego towaru?", "file": "zwroty_i_reklamacje.md", "keywords": ["klient", "2000"]},
+  {"q": "W jakim czasie oddajemy pieniądze za zwrot?", "file": "zwroty_i_reklamacje.md", "keywords": ["14"]},
+  {"q": "Ile czasu mamy na odpowiedź na reklamację?", "file": "zwroty_i_reklamacje.md", "keywords": ["14"]},
+  {"q": "Jaka jest gwarancja na silnik biurka elektrycznego?", "file": "zwroty_i_reklamacje.md", "keywords": ["2 lata"]},
+  {"q": "Klient zauważył uszkodzenie po rozpakowaniu paczki. Do kiedy może to zgłosić?", "file": "zwroty_i_reklamacje.md", "keywords": ["7"]},
+  {"q": "Czy mogę sam dać klientowi rabat za kłopot?", "file": "zwroty_i_reklamacje.md", "keywords": ["kierownik"]},
+  {"q": "Z jakim wyprzedzeniem zgłaszam dwutygodniowy urlop?", "file": "urlopy_i_nieobecnosci.md", "keywords": ["30"]},
+  {"q": "Do kiedy muszę wykorzystać zaległy urlop?", "file": "urlopy_i_nieobecnosci.md", "keywords": ["30 września"]},
+  {"q": "Do której godziny trzeba zgłosić urlop na żądanie?", "file": "urlopy_i_nieobecnosci.md", "keywords": ["9:00"]},
+  {"q": "Ile dni w tygodniu mogę pracować z domu?", "file": "urlopy_i_nieobecnosci.md", "keywords": ["2"]},
+  {"q": "Jaki jest ryczałt za pracę zdalną?", "file": "urlopy_i_nieobecnosci.md", "keywords": ["100"]},
+  {"q": "Ile znaków musi mieć hasło?", "file": "it_i_sprzet.md", "keywords": ["14"]},
+  {"q": "Zgubiłem laptopa służbowego, co robić?", "file": "it_i_sprzet.md", "keywords": ["24"]},
+  {"q": "Czy mogę wkleić umowę klienta do ChatGPT?", "file": "it_i_sprzet.md", "keywords": ["nie"]},
+  {"q": "Jaki jest limit za hotel w Warszawie na delegacji?", "file": "delegacje.md", "keywords": ["500"]},
+  {"q": "Ile wynosi zwrot za kilometr prywatnym autem?", "file": "delegacje.md", "keywords": ["1,15"]},
+  {"q": "Ile wynosi urlop macierzyński?", "file": null, "keywords": []},
+  {"q": "Jakie są godziny otwarcia stołówki?", "file": null, "keywords": []},
+  {"q": "Kiedy jest wypłata pensji?", "file": null, "keywords": []}
+]

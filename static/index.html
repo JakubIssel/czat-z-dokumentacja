@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zapytaj dokumentację</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Zapytaj dokumentację firmy</h1>
+      <p class="lead">Odpowiedzi pochodzą wyłącznie z regulaminów i procedur. Każda ma podane źródło.</p>
+    </header>
+
+    <section id="chat" aria-live="polite"></section>
+
+    <div class="examples" id="examples">
+      <button type="button">Ile dni ma klient na zwrot towaru?</button>
+      <button type="button">Jaki jest limit za hotel w Warszawie?</button>
+      <button type="button">Ile znaków musi mieć hasło?</button>
+      <button type="button">Ile wynosi urlop macierzyński?</button>
+    </div>
+
+    <form id="ask-form">
+      <label for="question" class="visually-hidden">Pytanie</label>
+      <input id="question" name="question" type="text" maxlength="1000" autocomplete="off"
+             placeholder="Np. do kiedy rozliczam delegację?" required>
+      <button type="submit" id="send">Zapytaj</button>
+    </form>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
