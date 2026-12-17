@@ -1,5 +1,7 @@
 # Czat z dokumentacją firmy (RAG z cytatami)
 
+[![testy](https://github.com/JakubIssel/czat-z-dokumentacja/actions/workflows/testy.yml/badge.svg)](https://github.com/JakubIssel/czat-z-dokumentacja/actions/workflows/testy.yml)
+
 **Problem klienta:** pracownicy co chwilę pytają kadry, IT i obsługę klienta o to samo: limity delegacji, terminy zwrotów, zasady urlopów. Odpowiedzi są w regulaminach, ale nikt ich nie czyta.
 
 **Rozwiązanie:** czat, który odpowiada wyłącznie na podstawie dokumentów firmy i przy każdej odpowiedzi pokazuje cytat ze źródła. Gdy dokumenty nie zawierają odpowiedzi, mówi „nie wiem”, zamiast zgadywać.
@@ -49,7 +51,9 @@ Z `--llm` skrypt sprawdza też, czy odpowiedź zawiera oczekiwane fakty i źród
 python server.py --demo
 ```
 
-Otwórz http://127.0.0.1:8000. W trybie demo zamiast modelu odpowiedzią jest pierwsze zdanie najlepszego fragmentu. Wyszukiwanie, cytaty i interfejs działają naprawdę. W tym trybie nie ma też odpowiedzi „nie wiem”: tę decyzję podejmuje model.
+<img src="obrazy/czat.png" width="600" alt="Czat w trybie demo: odpowiedzi z przypisami do źródeł">
+
+Otwórz http://127.0.0.1:8000. W trybie demo zamiast modelu odpowiedzią jest pierwsze zdanie najlepszego fragmentu. Wyszukiwanie, cytaty i interfejs działają naprawdę. To zdanie nie zawsze odpowiada na pytanie: trzy pierwsze przykłady na stronie są dobrane tak, żeby pasowało, a na czwarty (urlop macierzyński) w dokumentach nie ma odpowiedzi. W tym trybie nie ma też odpowiedzi „nie wiem”: tę decyzję podejmuje model.
 
 ## Uruchomienie z prawdziwym modelem
 
